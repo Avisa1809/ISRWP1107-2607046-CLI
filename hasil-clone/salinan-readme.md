@@ -1,0 +1,9 @@
+# Praktikum CLI ISRWP1107 
+Nama: Avisa Zalea Putri Kurnia 
+NIM: 2607046
+Kelas: B 
+## Tujuan 
+Menggunakan CLI untuk operasi berkas dan navigasi. 
+## Struktur Folder - dokumen: berkas latihan awal - data: salinan berkas - arsip: berkas yang dipindahkan - skrip: skrip Bash sederhana 
+## Perintah yang Dipelajari 
+pwd, ls, cd, mkdir, touch, cat, cp, mv, find 
